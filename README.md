@@ -1,6 +1,25 @@
 # PRACTICAS_PSA
 
 
+
+<!-- demo -->
+## Así se ve
+
+| Tablero de resultados (`dashboard.html`) | Left 4 Dead (juego con IA adaptativa) |
+|---|---|
+| <img src="docs/media/01-dashboard.png" alt="Tablero de resultados"> | <img src="docs/media/03-left4dead.png" alt="Pantalla de inicio de Left 4 Dead"> |
+
+**Left 4 Dead en acción:** el director de IA ajusta los desafíos según cómo juegas (WASD para moverte, clic para disparar).
+
+<img src="docs/media/04-left4dead-juego.png" alt="Partida de Left 4 Dead" width="720">
+
+**PIA · enjambre adaptativo:** comparación de algoritmos en funciones de prueba.
+
+| Esfera | Rosenbrock | Convergencia |
+|---|---|---|
+| <img src="PIA/comparacion_esfera.png" alt="Comparación en la esfera"> | <img src="PIA/comparacion_rosenbrock.png" alt="Comparación en Rosenbrock"> | <img src="PIA/convergencia_rosenbrock_demo.png" alt="Convergencia en Rosenbrock"> |
+<!-- /demo -->
+
 ## 📋 Executive Summary
 
 This repository represents a consolidated, enterprise-grade portfolio of five distinct software engineering projects. It demonstrates a progression from foundational algorithm implementation to complex adaptive systems and AI-integrated automation.
