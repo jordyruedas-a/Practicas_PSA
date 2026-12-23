@@ -230,3 +230,7 @@ El instalador guarda un registro en `instalacion.log` (versión de Windows, paso
 ## Licencia
 
 MIT, ver [`LICENSE`](LICENSE).
+
+## PIA4: CineVibeAI (recomendador de películas)
+
+El proyecto del repositorio `recomendador-peliculas` vive ahora en [`PIA4/`](PIA4) con su README, el dataset y los prompts. El cuaderno `Newton_PIA4.ipynb` es el mismo.
