@@ -145,5 +145,88 @@ python semaforo.py
 cd ../Practica2
 python practica2.py
 
+<!-- instalador -->
+## Instalación en una PC nueva (sin Claude ni nada previo)
 
+1. Descarga el repositorio (`Code` → `Download ZIP`, descomprime) o clónalo con `git clone`.
+2. Haz doble clic en **`Instalar.bat`**.
+3. Espera a que termine: prepara el entorno (Python/Node y librerías si hacen falta) y deja el proyecto listo para usarse.
 
+Si algo falla, el instalador copia solo un **diagnóstico** al portapapeles (versión, sistema y registro de la instalación, sin datos personales). Pégalo en el chat para que te ayuden. El registro completo queda en `instalacion.log`.
+
+Requisitos: Windows 10/11 con internet. Todo lo demás lo instala el propio `Instalar.bat` (usa `winget`).
+
+<!-- readme-completo -->
+
+## Requisitos
+
+- Windows 10 u 11 con conexión a internet (para la primera instalación).
+- Python 3.10+ (el instalador lo pone si falta) y las librerías del proyecto en un entorno virtual `.venv`.
+
+## Uso
+
+Cada carpeta (`Practica1`…`Practica4`, `PIA`, `PIA4`, `Left4Dead`) es independiente; entra y ejecuta su script o abre su página.
+
+## Cómo funciona (diagrama)
+
+```mermaid
+flowchart LR
+  A[Practica1: trafico multiagente] --- B[Practica2: grafos y geometria]
+  B --- C[Practica3] --- D[Practica4]
+  E[PIA / PIA4: proyecto integrador] --- F[Left4Dead: director IA]
+```
+
+## Estructura del repositorio
+
+```text
+├── Left4Dead/
+│   ├── Left4Dead.css
+│   ├── Left4Dead.html
+│   ├── Left4Dead.js
+│   └── README.md
+├── PIA/
+│   ├── comparacion_esfera.png
+│   ├── comparacion_rosenbrock.png
+│   ├── controlador_difuso.py
+│   ├── convergencia_rosenbrock_demo.png
+│   ├── funciones_prueba.py
+│   ├── main.py
+│   ├── pso_adaptativo.py
+│   ├── requirements.txt
+│   └── resultados_red.txt
+├── PIA4/
+│   └── Newton_PIA4.ipynb
+├── Practica1/
+│   └── semaforo.py
+├── Practica2/
+│   ├── ejemplo_practica2.py
+│   ├── matriz_amigos.txt
+│   ├── practica2.py
+│   └── resultados_red.txt
+├── Practica3/
+│   └── practica3.py
+├── Practica4/
+│   └── practica4.py
+├── .gitignore
+├── Instalar.bat
+├── LICENSE
+└── README.md
+```
+
+## Pruebas
+
+Ejecutar cada script y comparar las gráficas con las de su carpeta.
+
+## Solución de problemas
+
+- Si `Instalar.bat` falla, pega en el chat el diagnóstico que quedó en el portapapeles (o abre `instalacion.log`).
+- Vuelve a ejecutar `Instalar.bat`: es seguro repetirlo, no duplica nada.
+- Si falta `skfuzzy`, ejecuta de nuevo `Instalar.bat`.
+
+## Diagnóstico
+
+El instalador guarda un registro en `instalacion.log` (versión de Windows, pasos y errores) y, si algo falla, lo copia al portapapeles listo para pegar. No incluye contraseñas ni datos personales.
+
+## Licencia
+
+MIT, ver [`LICENSE`](LICENSE).
